@@ -58,5 +58,3 @@ dhis2sdk = "1.10.1-EVENTDOWNLOAD"
 ```
 
 Ensure that this version matches the one you specified in the `gradle/libs.versions.toml` file when modifying the SDK version name.
-
-By following these steps, you can efficiently test your changes to the DHIS2 Android SDK within your application without the overhead of a full Maven publication.
