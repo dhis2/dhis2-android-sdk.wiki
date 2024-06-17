@@ -1,6 +1,6 @@
 # Local deploy for testing
 
-The DHIS2 Android SDK is a library, so the typical way to consume it is by publishing it to Maven (check the release process page). In development stages, it might be handy to be able to test the SDK in the context of an application. In order to avoid publications to Maven, which usually takes a good amount of time, it is possible to publish to your Maven Local repository and consume it from a local application.
+The DHIS2 Android SDK is a library that you normally use by publishing it to Maven (refer to the release process page for details). However, during development, you might want to test the SDK within an app without going through the full Maven publication process, which can be time-consuming. To simplify this, you can publish the SDK to your local Maven repository and use it directly from there in your application.
 
 ## Deploy to Maven Local
 
