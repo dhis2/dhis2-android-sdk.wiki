@@ -1,7 +1,5 @@
 # DHIS2 Android SDK - Welcome to the Wiki
 
-![DHIS2 Android SDK](https://www.dhis2.org/sites/default/files/images/DHIS2_logo.png)
-
 Welcome to the DHIS2 Android SDK Wiki! This space is dedicated to providing comprehensive documentation and guidance for using and contributing to the DHIS2 Android SDK.
 
 ## Overview
@@ -42,8 +40,8 @@ Join our community of developers and users to collaborate, ask questions, and sh
 Engage with other developers on our SDK community forums. [Join the Discussion](https://community.dhis2.org/tag/sdk)
 
 ### 📧 Contact Us
-If you need more help or have specific inquiries, feel free to reach out to our support team. [Contact Support](android@dhis2.org)
+If you need more help or have specific inquiries, feel free to reach out to our support team at android@dhis2.org.
 
 ---
 
-We hope you find this Wiki helpful in your journey with the DHIS2 Android SDK. Dive in and start building powerful health information systems for a healthier world.
+We hope you find this Wiki helpful in your journey with the DHIS2 Android SDK.
