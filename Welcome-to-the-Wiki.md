@@ -1,5 +1,3 @@
-# DHIS2 Android SDK - Welcome to the Wiki
-
 Welcome to the DHIS2 Android SDK Wiki! This space is dedicated to providing comprehensive documentation and guidance for using and contributing to the DHIS2 Android SDK.
 
 ## Overview
