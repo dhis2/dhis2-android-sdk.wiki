@@ -33,3 +33,9 @@ repositories {
     ...
 }
 ```
+Finally, the SDK version number must be updated in the `dependencies` section or the catalog. For example, the DHIS2 Android Capture app uses the Gradle version catalog to define the versions, so it will end up with this:
+```
+[versions]
+...
+dhis2sdk = "1.10.1-EVENTDOWNLOAD"
+```
