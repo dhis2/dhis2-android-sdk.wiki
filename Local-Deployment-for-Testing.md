@@ -23,10 +23,17 @@ Execute the following Gradle command to publish the SDK to your local Maven repo
 
 ### Step 3: Verify Local Maven Repository
 
-You can check your local Maven repository to ensure that the new version has been published. On Linux systems, the local repository is typically located at `~/.m2/repository/`. For the DHIS2 Android SDK, the path would be:
+You can check your local Maven repository to ensure that the new version has been published.
+On Linux systems, the local repository is typically located at `~/.m2/repository/`. For the DHIS2 Android SDK, the path would be:
 
 ```
 ~/.m2/repository/org/hisp/dhis/android-core
+```
+
+On Windows systems, the local repository is typically at `C:\Users\<yourUser>\.m2/repository/`.
+
+```
+C:\Users\<yourUser>\.m2\repository\org\hisp\dhis\android-core\
 ```
 
 ## Consuming a Local Library
