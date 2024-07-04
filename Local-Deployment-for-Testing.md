@@ -30,7 +30,7 @@ On Linux systems, the local repository is typically located at `~/.m2/repository
 ~/.m2/repository/org/hisp/dhis/android-core
 ```
 
-On Windows systems, the local repository is typically at `C:\Users\<yourUser>\.m2/repository/`.
+On Windows systems, the local repository is typically at `C:\Users\<yourUser>\.m2\repository\`.
 
 ```
 C:\Users\<yourUser>\.m2\repository\org\hisp\dhis\android-core\
