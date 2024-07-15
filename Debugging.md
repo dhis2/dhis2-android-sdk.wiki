@@ -44,7 +44,7 @@ Steps:
 2. Open a terminal and go to your Android home > platform tools folder (usually `Android/Sdk/platform-tools` in Linux systems). 
 3. Execute `adb shell` to access a shell in the Android device.
 4. Execute `su` to promote to a superuser session.
-5. Go to the application folder, the databases `cd /data/data/org.hisp.dhis.android.test/databases/`.
+5. Go to the application folder, the databases are located in `cd /data/data/org.hisp.dhis.android.test/databases/`.
 6. Check the list of databases in the folder with `ls` command.
 
 Then, there are two options to execute sql commands.
@@ -72,3 +72,22 @@ _id  uid          code  name                         displayName                
 2    bCqvfPR02Im        Pi                           Pi                           2013-03-11T17:39:33.083  2013-03-11T17:39:33.083  3.14 
 
 ```
+
+## File system
+
+### Android studio
+
+Go to "View" > "Tool windows" > "Device explorer" and access the route "/data/data/org.hisp.dhis.android.test".
+
+### Command line
+
+Using `adb`, it is possible to access the Android device file system.
+
+**Limitation:** it only works in emulators built with Google API images and root physical devices.
+
+Steps:
+1. Start and Android device (emulator).
+2. Open a terminal and go to your Android home > platform tools folder (usually `Android/Sdk/platform-tools` in Linux systems). 
+3. Execute `adb shell` to access a shell in the Android device.
+4. Execute `su` to promote to a superuser session.
+5. Go to the application folder `cd /data/data/org.hisp.dhis.android.test`.
