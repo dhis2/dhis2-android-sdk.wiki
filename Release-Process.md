@@ -25,7 +25,7 @@ Additionally, they can be manually published using a github action (Actions -> r
 ### Releases
 Release versions are manually published using a github action (Actions -> release.yml). Release publications can only be published from `main` or `master` branch. 
 
-Typically, the release process in Maven involves multiple steps:
+Typically, the release process in Maven involved multiple steps:
 
 1. Publish to the staging repository (the dashboard can be accessed [here](https://oss.sonatype.org/#welcome)).
 2. Close the repository.
