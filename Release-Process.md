@@ -15,14 +15,7 @@ This project is published to Maven. There are two types of publications:
 ## Version definition
 The SDK version is defined in the Gradle version catalog **always using the _-SNAPSHOT_ suffix**. This suffix is removed dynamically using a Gradle input parameter: `./gradlew publishToSonatype -PremoveSnapshotSuffix`. This parameter is processed in the root Gradle script to strip the suffix out.
 
-## Release process
-
-### Snapshots
-Snapshot versions are automatically published on every push to `develop`. This publication is triggered by Jenkins (defined in the Jenkinsfile).
-
-Additionally, they can be manually published using a github action (Actions -> release.yml). If the action is trigger on a branch other than `master` or `main`, it will publish a snapshot version.
-
-### Code Freeze Phase
+## Code Freeze Phase
 
 In preparation for the release, a "code freeze" phase begins to ensure stability and focus on bug and defect fixing. For having this phase started:
 
@@ -36,6 +29,13 @@ Update the SDK's version name and code to the upcoming release version. This cha
 During this phase, testing efforts are intensified, and only fixes to bugs and defects should be merged into the **upcoming-release-version-rc** branch (and also to **develop** branch); chore nad feature tasks  addressed during this period, would only go to **develop** branch.
 
 This code freeze ensures a controlled and stable release process, minimizing last-minute issues.
+
+## Release process
+
+### Snapshots
+Snapshot versions are automatically published on every push to `develop`. This publication is triggered by Jenkins (defined in the Jenkinsfile).
+
+Additionally, they can be manually published using a github action (Actions -> release.yml). If the action is trigger on a branch other than `master` or `main`, it will publish a snapshot version.
 
 ### Releases
 Release versions are manually published using a github action (Actions -> release.yml). Release publications can only be published from `main` or `master` branch. 
