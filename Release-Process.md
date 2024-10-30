@@ -20,12 +20,15 @@ The SDK version is defined in the Gradle version catalog **always using the _-SN
 In preparation for the release, a "code freeze" phase begins to ensure stability and focus on bug and defect fixing. For having this phase started:
 
 1. Create Release Candidate Branch
+
 A branch is created from **develop** with the naming format **upcoming-release-version-rc** (e.g., **1.10-rc**). This branch serves as the release candidate and will be updated with required fixes during this phase.
 
 2. Update Version Name and Code
+
 Update the SDK's version name and code to the upcoming release version. This change should be made on a new branch from and to **develop** and submitted via a pull request. Ensure the version code is correctly incremented, and the name follow the format new-version-SNAPSHOT (e.g., **1.11-SNAPSHOT**).
 
 3. Testing and Final Changes
+
 During this phase, testing efforts are intensified, and only fixes to bugs and defects should be merged into the **upcoming-release-version-rc** branch (and also to **develop** branch); chore nad feature tasks  addressed during this period, would only go to **develop** branch.
 
 This code freeze ensures a controlled and stable release process, minimizing last-minute issues.
