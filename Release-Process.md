@@ -29,7 +29,7 @@ Update the SDK's version name and code to the upcoming release version. This cha
 
 3. Testing and Final Changes
 
-During this phase, testing efforts are intensified, and only fixes to bugs and defects should be merged into the **upcoming-release-version-rc** branch (and also to **develop** branch); chore nad feature tasks  addressed during this period, would only go to **develop** branch.
+During this phase, testing efforts are intensified, and only fixes to bugs and defects should be merged into the **upcoming-release-version-rc** branch (and also to **develop** branch); chore and feature tasks addressed during this period, would only go to **develop** branch.
 
 This code freeze ensures a controlled and stable release process, minimizing last-minute issues.
 
@@ -38,10 +38,10 @@ This code freeze ensures a controlled and stable release process, minimizing las
 ### Snapshots
 Snapshot versions are automatically published on every push to `develop`. This publication is triggered by Jenkins (defined in the Jenkinsfile).
 
-Additionally, they can be manually published using a github action (Actions -> release.yml). If the action is trigger on a branch other than `master` or `main`, it will publish a snapshot version.
+Additionally, they can be manually published using a Github action (Actions -> release.yml). If the action is trigger on a branch other than `master` or `main`, it will publish a snapshot version.
 
 ### Releases
-Release versions are manually published using a github action (Actions -> release.yml). Release publications can only be published from `main` or `master` branch. 
+Release versions are manually published using a Github action (Actions -> release.yml). Release publications can only be published from `main` or `master` branch. 
 
 Typically, the release process in Maven involved multiple steps:
 
@@ -49,6 +49,6 @@ Typically, the release process in Maven involved multiple steps:
 2. Close the repository.
 3. Release the repository.
 
-There is plugin that allows to close and release the repository from code, so there is no need to access the dashboard. This plugin is used in the github action so triggering the action is enough to publish the repository.
+There is plugin that allows to close and release the repository from code, so there is no need to access the dashboard. This plugin is used in the Github action so triggering the action is enough to publish the repository.
 
 The publication might take some time to be available in Maven, usually around 20 minutes.
