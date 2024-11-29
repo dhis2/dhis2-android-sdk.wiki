@@ -41,6 +41,7 @@ Snapshot versions are automatically published on every push to `develop`. This p
 Additionally, they can be manually published using a Github action (Actions -> release.yml). If the action is trigger on a branch other than `master` or `main`, it will publish a snapshot version.
 
 ### Releases
+
 Release versions are manually published using a Github action (Actions -> release.yml). Release publications can only be published from `main` or `master` branch. 
 
 Typically, the release process in Maven involved multiple steps:
@@ -52,3 +53,7 @@ Typically, the release process in Maven involved multiple steps:
 There is plugin that allows to close and release the repository from code, so there is no need to access the dashboard. This plugin is used in the Github action so triggering the action is enough to publish the repository.
 
 The publication might take some time to be available in Maven, usually around 20 minutes.
+
+### Release notes
+
+With each major, patch and hotfix release, the new features and bugfixes are listed alongside the code. Currently, a preliminary list is generated using the project management tool Jira for bugs and features, while updates in the libraries and breaking changes are manually added. The finalized list is published when the new version is released and announced.
