@@ -57,3 +57,9 @@ The publication might take some time to be available in Maven, usually around 20
 ### Release notes
 
 With each major, patch and hotfix release, the new features and bugfixes are listed alongside the code. Currently, a preliminary list is generated using the project management tool Jira for bugs and features, while updates in the libraries and breaking changes are manually added. The finalized list is published when the new version is released and announced.
+
+### Documentation
+
+There are two DHIS2 portals where the SDK documentation for developer is publised: [The developer portal](https://developers.dhis2.org/mobile) and the [DHIS2 documentation page](https://docs.dhis2.org/en/develop/developing-with-the-android-sdk/overview.html). The source files from these portals is found in the directory [docs/content/developer](https://github.com/dhis2/dhis2-android-sdk/tree/master/docs/content/developer), and is updated before each release.
+
+Additionally, the public API documentation is published through hithub pages. It can be found [here](https://dhis2.github.io/dhis2-android-sdk/api/). This page is automatically generated and published when there is a change in the master branch using Github actions.
