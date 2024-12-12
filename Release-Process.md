@@ -60,6 +60,6 @@ With each major, patch and hotfix release, the new features and bugfixes are lis
 
 ### Documentation
 
-There are two DHIS2 portals where the SDK documentation for developer is publised: [The developer portal](https://developers.dhis2.org/mobile) and the [DHIS2 documentation page](https://docs.dhis2.org/en/develop/developing-with-the-android-sdk/overview.html). The source files for these portals are located in the[docs/content/developer](https://github.com/dhis2/dhis2-android-sdk/tree/master/docs/content/developer) directory, and are updated before each release.
+There are two DHIS2 portals where the SDK documentation for developer is publised: [The developer portal](https://developers.dhis2.org/mobile) and the [DHIS2 documentation page](https://docs.dhis2.org/en/develop/developing-with-the-android-sdk/overview.html). The source files for these portals are located in the [docs/content/developer](https://github.com/dhis2/dhis2-android-sdk/tree/master/docs/content/developer) directory, and are updated before each release.
 
 Additionally, the public API documentation is published via Github Pages and can be accessed [here](https://dhis2.github.io/dhis2-android-sdk/api/). This page is automatically generated and published whenever there is a change in the master branch using Github actions.
